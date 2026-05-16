@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt | RezeptBereit</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <a href="index.html"><img src="assets/logo-wortbildmarke.png" alt="RezeptBereit Logo" class="logo"></a>
+  <nav aria-label="Hauptnavigation">
+    <a href="index.html">Start</a>
+    <a href="produkt.html">Produkt</a>
+    <a href="preise.html">Preise</a>
+    <a href="about.html">Über uns</a>
+    <a href="lizenz.html">Lizenz</a>
+    <a href="datenschutz.html">Datenschutz</a>
+    <a href="barrierefreiheit.html">Barrierefreiheit</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="impressum.html">Impressum</a>
+    <a href="medien.html">Medien</a>
+  </nav>
+</header>
+<main>
+<h1>Kontakt</h1>
+<section>
+  <p><strong>RezeptBereit</strong><br>Mittelgasse 14<br>2632 Wimpassing<br>Österreich</p>
+  <p>E-Mail: kontakt@rezeptbereit.at<br>Telefon: +43 000 000000</p>
+</section>
+<section>
+  <h2>Kontaktformular</h2>
+  <label for="name">Name</label><input id="name" type="text">
+  <label for="email">E-Mail-Adresse</label><input id="email" type="email">
+  <label for="nachricht">Nachricht</label><textarea id="nachricht" rows="5"></textarea>
+  <p><button type="button" onclick="mockSend()">Nachricht senden</button></p>
+  <p id="formularstatus" aria-live="polite"></p>
+  <p class="small">Datenschutzhinweis: Die eingegebenen Daten werden nur zur Bearbeitung Ihrer Anfrage verwendet.</p>
+</section>
+</main>
+<footer>
+  <p class="small">RezeptBereit – statisches Uni-Projekt. Keine echte Rezeptverarbeitung, keine echte Zahlung und keine medizinische Beratung.</p>
+</footer>
+</body>
+</html>

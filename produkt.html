@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produkt | RezeptBereit</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <a href="index.html"><img src="assets/logo-wortbildmarke.png" alt="RezeptBereit Logo" class="logo"></a>
+  <nav aria-label="Hauptnavigation">
+    <a href="index.html">Start</a>
+    <a href="produkt.html">Produkt</a>
+    <a href="preise.html">Preise</a>
+    <a href="about.html">Über uns</a>
+    <a href="lizenz.html">Lizenz</a>
+    <a href="datenschutz.html">Datenschutz</a>
+    <a href="barrierefreiheit.html">Barrierefreiheit</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="impressum.html">Impressum</a>
+    <a href="medien.html">Medien</a>
+  </nav>
+</header>
+<main>
+<h1>Produkt</h1>
+<section>
+  <h2>Was macht RezeptBereit?</h2>
+  <p>RezeptBereit zeigt Ihnen den Status Ihres Rezepts an. So können Sie einen unnötigen Weg zur Apotheke vermeiden.</p>
+  <ul>
+    <li>Rezept eingegangen</li>
+    <li>Rezept wird vorbereitet</li>
+    <li>Rezept ist abholbereit</li>
+    <li>Rezept ist noch nicht verfügbar</li>
+  </ul>
+</section>
+<section>
+  <h2>Rezeptstatus prüfen</h2>
+  <label for="rezeptnummer">Rezeptnummer oder Versicherungsnummer</label>
+  <input id="rezeptnummer" type="text" placeholder="z. B. RZ12345 oder 1234 567890">
+  <p><button type="button" onclick="checkStatus()">Status prüfen</button></p>
+  <p id="statusausgabe" aria-live="polite">Noch kein Status geprüft.</p>
+  <p class="small">Geben Sie Ihre Rezeptnummer oder Versicherungsnummer ein, um den aktuellen Status zu prüfen.</p>
+</section>
+<section>
+  <h2>Für Familien und Angehörige</h2>
+  <img src="assets/familie.jpg" alt="Familie als Symbol für Angehörige, die beim Rezeptstatus helfen können">
+</section>
+</main>
+<footer>
+  <p class="small">RezeptBereit – statisches Uni-Projekt. Keine echte Rezeptverarbeitung, keine echte Zahlung und keine medizinische Beratung.</p>
+</footer>
+</body>
+</html>
